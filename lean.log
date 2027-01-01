@@ -1,0 +1,7 @@
+'Window.guards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Window.deadline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Charge.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Duty.memory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Duty.read_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Duty.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exclusion.noSuccess' depends on axioms: [propext, Classical.choice, Quot.sound]

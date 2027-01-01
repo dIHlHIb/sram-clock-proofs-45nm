@@ -1,0 +1,40 @@
+Step joints
+F idle launch, high X: isolated diode jump on n drains and access sources
+role=0 possible on F bias box diodeD- extra leakD overdrive+ softAcc- tail1 tail2
+role=0 remaining 18 excluded over full box (16 visits)
+role=1 possible on F bias box diodeD- extra leakD overdrive+ softAcc- tail1 tail2
+role=1 remaining 18 excluded over full box (18 visits)
+role=2 possible on F bias box diodeD- diodeS- extra leakD leakS overdrive- softAcc- tail1 tail2
+role=2 remaining 16 excluded over full box (190 visits)
+role=3 possible on F bias box diodeD- diodeS- extra leakD leakS overdrive+ overdrive- softAcc- tail1 tail2
+role=3 remaining 15 excluded over full box (160 visits)
+Step c++ -std=c++17 -O3
+Step faces
+F high line: verified adverse sense gate example
+role=0 pin=0 lower leaves=2 signed mA (approx) 2.856633635e-08
+role=0 pin=0 upper leaves=2 signed mA (approx) 1.972136378e-08
+role=0 pin=1 lower leaves=2 signed mA (approx) 2.78110144e-10
+role=0 pin=1 upper leaves=2 signed mA (approx) 2.872686556e-07
+role=1 pin=0 lower leaves=2 signed mA (approx) 7.706826447e-08
+role=1 pin=0 upper leaves=5 signed mA (approx) 3.452485539e-10
+role=1 pin=1 lower leaves=2 signed mA (approx) 4.408828589e-07
+role=1 pin=1 upper leaves=5 signed mA (approx) 6.260378476e-10
+role=2 pin=0 lower leaves=7 signed mA (approx) 6.427596844e-12
+role=2 pin=0 upper leaves=23 signed mA (approx) 3.105463827e-10
+role=2 pin=2 lower leaves=7 signed mA (approx) 6.426958681e-12
+role=2 pin=2 upper leaves=23 signed mA (approx) 3.105463791e-10
+role=3 pin=0 lower leaves=6 signed mA (approx) 3.85629162e-08
+role=3 pin=0 upper leaves=22 signed mA (approx) 1.612262559e-10
+role=3 pin=1 lower leaves=8 signed mA (approx) 1.729574421e-10
+role=3 pin=1 upper leaves=11 signed mA (approx) -5.037019407e-11
+Step c++ -std=c++17 -O3
+Step rows
+role=0 rev=0 leaves=427 loss and self upper (approx) 1.049375309 0.7493581851 3.445032111
+role=0 rev=1 leaves=2058 loss and self upper (approx) 0.9876283576 0.7499696809 1.116774553
+role=1 rev=0 leaves=447 loss and self upper (approx) 1.125056917 0.7478526468 3.785650395
+role=1 rev=1 leaves=2496 loss and self upper (approx) 0.9616742004 0.749889466 1.114037789
+role=2 rev=0 leaves=77212 loss and self upper (approx) 0.7199957988 0.762923573 1.634150558
+role=2 rev=1 leaves=64900 loss and self upper (approx) 0.7199952915 1.498060338 2.742427053
+role=3 rev=0 leaves=3408 loss and self upper (approx) 1.998413237 1.997078112 6.723165629
+role=3 rev=1 leaves=11487 loss and self upper (approx) 1.99916538 1.999994373 1.978850571
+Step c++ -std=c++17 -O3

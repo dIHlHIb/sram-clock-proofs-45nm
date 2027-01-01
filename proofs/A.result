@@ -1,0 +1,1 @@
+{"case": "A", "result": "UNKNOWN", "reason": "no same-bit write", "seconds": 1.28119, "sim": {"status": "pass", "C": 156, "F": 16, "P": 40, "ps": 5084, "seconds": 0.50271}}

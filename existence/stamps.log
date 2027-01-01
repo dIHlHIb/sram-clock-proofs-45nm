@@ -1,0 +1,10 @@
+A steps 294 mV -123 1129 minima/0.01fF 900 2312 400 diag<= 156 fF
+B steps 476 mV -131 1132 minima/0.01fF 750 2336 600 diag<= 218 fF
+C steps 544 mV -130 1151 minima/0.01fF 700 2648 400 diag<= 189 fF
+D steps 504 mV -133 1144 minima/0.01fF 800 3048 300 diag<= 264 fF
+E steps 1134 mV -133 1148 minima/0.01fF 950 144 600 diag<= 443 fF
+F steps 1978 mV -137 1166 minima/0.01fF 950 3272 400 diag<= 275 fF
+G steps 3 mV -127 1147 minima/0.01fF 1250 3912 600 diag<= 222 fF
+H steps 3 mV -134 1164 minima/0.01fF 1050 3248 300 diag<= 292 fF
+min margin /0.01fF 144 max diag fF 443 steps 4936
+reduced line shunt, rejected: no contraction L

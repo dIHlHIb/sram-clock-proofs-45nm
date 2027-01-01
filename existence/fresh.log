@@ -1,0 +1,49 @@
+fresh A {'result': 'YES', 'C': 196, 'F': 32, 'P': 56, 'regions': [1, 1, 1, 1, 1], 'ready_fs': [36000, 36000, 104000, 102500, 194000], 'slack_mV': [7, 7, 11, 2, 1], 'gap_mV': 907} queries 36096 archive identical, seconds 7.95
+fresh B {'result': 'YES', 'C': 172, 'F': 32, 'P': 88, 'regions': [1, 1, 1, 2, 2], 'ready_fs': [48000, 36000, 106000, 136000, 170500], 'slack_mV': [9, 1, 9, 9, 2], 'gap_mV': 844} queries 50726 archive identical, seconds 19.34
+fresh C {'result': 'YES', 'C': 228, 'F': 56, 'P': 104, 'regions': [1, 1, 1, 1, 2], 'ready_fs': [72000, 72000, 136000, 160000, 227600], 'slack_mV': [0, 4, 1, 3, 0], 'gap_mV': 830} queries 63433 archive identical, seconds 27.34
+fresh D {'result': 'YES', 'C': 180, 'F': 32, 'P': 96, 'regions': [1, 1, 1, 1, 3], 'ready_fs': [48000, 48000, 108000, 147000, 178500], 'slack_mV': [0, 2, 9, 11, 0], 'gap_mV': 863} queries 65306 archive identical, seconds 34.79
+fresh E {'result': 'YES', 'C': 188, 'F': 48, 'P': 88, 'regions': [1, 1, 1, 1, 8], 'ready_fs': [72000, 72000, 134000, 148000, 188000], 'slack_mV': [0, 3, 5, 5, 0], 'gap_mV': 666} queries 143139 archive identical, seconds 54.21
+fresh F {'result': 'YES', 'C': 244, 'F': 48, 'P': 120, 'regions': [2, 2, 4, 2, 8], 'ready_fs': [156000, 120000, 128000, 178000, 243600], 'slack_mV': [0, 1, 3, 2, 0], 'gap_mV': 517} queries 238786 archive identical, seconds 125.46
+fresh G {'result': 'NO', 'corner': [1020, 10], 'X_min': 856} queries 414 archive identical, seconds 0.02
+fresh H {'result': 'NO', 'corner': [1030, 0], 'X_min': 928} queries 408 archive identical, seconds 0.01
+All 598308 requests recomputed
+Step python3 -B negative.py
+CONTROL {'result': 'YES', 'C': 196, 'F': 32, 'P': 56, 'regions': [1, 1, 1, 1, 1], 'ready_fs': [36000, 36000, 104000, 102500, 194000], 'slack_mV': [7, 7, 11, 2, 1], 'gap_mV': 907}
+CONTROL {'result': 'NO', 'corner': [1020, 10], 'X_min': 856}
+REJECT wrong deck | different netlist
+REJECT unknown field | fields
+REJECT changed cell size | paired count
+REJECT sense rewire | DGS
+REJECT swapped targets | switch wiring
+REJECT high-impedance driver | integer range
+REJECT claimed shorter cycle | schedule
+REJECT fractional strobe | integer range
+REJECT phase shift | read exit at 36000 face 4 gap -7324000
+REJECT missing off rows | vector length
+REJECT missing recovery | last unbounded step
+REJECT omit idle | idle exit at 4000 face 1 gap -37032000
+REJECT old bit confused | guard inclusion
+REJECT old bit confused reverse | guard inclusion
+REJECT half the supply box | vector length
+REJECT impossible projection | projection range
+REJECT empty charge cut | guard inclusion
+REJECT invented exit | off exit at 0 face 0 gap -1868617000
+REJECT zero-duration prefix | last unbounded step
+REJECT increase passive line loading | idle contact at 0 face 4 gap -2576046000
+REJECT change drive after solve | same exit at 0 face 4 gap -17567967000
+REJECT omit last part of recovery | guard inclusion
+REJECT witness outside box | integer range
+REJECT false infinite duration | last unbounded step
+REJECT wrong obstruction | off exit at 0 face 3 gap -185693000
+REJECT no unselected proof | vector length
+PASS
+Step python3 -B archive.py
+A {"result": "YES", "C": 196, "F": 32, "P": 56, "regions": [1, 1, 1, 1, 1], "ready_fs": [36000, 36000, 104000, 102500, 194000], "slack_mV": [7, 7, 11, 2, 1], "gap_mV": 907, "queries": 36096, "seconds": 0.12675}
+B {"result": "YES", "C": 172, "F": 32, "P": 88, "regions": [1, 1, 1, 2, 2], "ready_fs": [48000, 36000, 106000, 136000, 170500], "slack_mV": [9, 1, 9, 9, 2], "gap_mV": 844, "queries": 50726, "seconds": 0.17909}
+C {"result": "YES", "C": 228, "F": 56, "P": 104, "regions": [1, 1, 1, 1, 2], "ready_fs": [72000, 72000, 136000, 160000, 227600], "slack_mV": [0, 4, 1, 3, 0], "gap_mV": 830, "queries": 63433, "seconds": 0.19078}
+D {"result": "YES", "C": 180, "F": 32, "P": 96, "regions": [1, 1, 1, 1, 3], "ready_fs": [48000, 48000, 108000, 147000, 178500], "slack_mV": [0, 2, 9, 11, 0], "gap_mV": 863, "queries": 65306, "seconds": 0.17541}
+E {"result": "YES", "C": 188, "F": 48, "P": 88, "regions": [1, 1, 1, 1, 8], "ready_fs": [72000, 72000, 134000, 148000, 188000], "slack_mV": [0, 3, 5, 5, 0], "gap_mV": 666, "queries": 143139, "seconds": 0.43564}
+F {"result": "YES", "C": 244, "F": 48, "P": 120, "regions": [2, 2, 4, 2, 8], "ready_fs": [156000, 120000, 128000, 178000, 243600], "slack_mV": [0, 1, 3, 2, 0], "gap_mV": 517, "queries": 238786, "seconds": 0.72645}
+G {"result": "NO", "corner": [1020, 10], "X_min": 856, "queries": 414, "seconds": 0.00126}
+H {"result": "NO", "corner": [1030, 0], "X_min": 928, "queries": 408, "seconds": 0.00198}
+PASS | Lean, full-box checks, fresh A-H, negative tests and archived replay

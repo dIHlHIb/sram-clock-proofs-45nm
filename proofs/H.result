@@ -1,0 +1,1 @@
+{"case": "H", "result": "NO", "corner": [1030, 0], "X_min": 928, "calls": 2, "queries": 408, "boxes": 2144, "generate": 0.01105, "check": 0.01519, "seconds": 0.02624}

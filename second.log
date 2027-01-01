@@ -1,0 +1,145 @@
+nice: setpriority: Operation not permitted
+heavy: place 0 after 0 s
+2026-12-31T16:14:13Z start G
+2026-12-31T16:14:13Z trying Short
+2026-12-31T16:14:13Z checking 2 0.016
+2026-12-31T16:14:13Z G {'case': 'G', 'result': 'NO', 'corner': [1020, 10], 'X_min': 856, 'calls': 2, 'queries': 414, 'boxes': 2246, 'generate': 0.01645, 'check': 0.01715, 'seconds': 0.03391, 'method': 'Short', 'rejected': []}
+2026-12-31T16:14:13Z start H
+2026-12-31T16:14:13Z trying Short
+2026-12-31T16:14:13Z checking 2 0.012
+2026-12-31T16:14:13Z H {'case': 'H', 'result': 'NO', 'corner': [1030, 0], 'X_min': 928, 'calls': 2, 'queries': 408, 'boxes': 2144, 'generate': 0.0119, 'check': 0.01574, 'seconds': 0.02801, 'method': 'Short', 'rejected': []}
+2026-12-31T16:14:13Z start A
+2026-12-31T16:14:13Z trying Short
+2026-12-31T16:14:13Z off 36000
+2026-12-31T16:14:13Z idle 36000
+2026-12-31T16:14:13Z read 32 104000
+2026-12-31T16:14:14Z flip 56 197000
+2026-12-31T16:14:14Z same 56 102500 C 204
+2026-12-31T16:14:15Z shorter 196 32 56
+2026-12-31T16:14:21Z checking 16 8.207
+2026-12-31T16:14:32Z A {'case': 'A', 'result': 'YES', 'C': 196, 'F': 32, 'P': 56, 'regions': [1, 1, 1, 1, 1], 'ready_fs': [36000, 36000, 104000, 102500, 194000], 'slack_mV': [7, 7, 11, 2, 1], 'gap_mV': 907, 'calls': 16, 'queries': 36096, 'boxes': 2369070, 'generate': 8.20711, 'check': 10.80062, 'seconds': 19.01261, 'method': 'Short', 'rejected': []}
+2026-12-31T16:14:32Z simulation A {'status': 'pass', 'C': 156, 'F': 16, 'P': 40, 'ps': 5084, 'seconds': 0.50579}
+2026-12-31T16:14:32Z start B
+2026-12-31T16:14:32Z trying Short
+2026-12-31T16:14:32Z off 48000
+2026-12-31T16:14:32Z idle 36000
+2026-12-31T16:14:33Z read 32 106000
+2026-12-31T16:14:34Z flip 88 170500
+2026-12-31T16:14:35Z same 88 136000 C 172
+2026-12-31T16:14:46Z checking 28 14.132
+2026-12-31T16:15:17Z B {'case': 'B', 'result': 'YES', 'C': 172, 'F': 32, 'P': 88, 'regions': [1, 1, 1, 2, 2], 'ready_fs': [48000, 36000, 106000, 136000, 170500], 'slack_mV': [9, 1, 9, 9, 2], 'gap_mV': 844, 'calls': 28, 'queries': 50726, 'boxes': 7268506, 'generate': 14.13203, 'check': 30.94766, 'seconds': 45.08699, 'method': 'Short', 'rejected': []}
+2026-12-31T16:15:18Z simulation B {'status': 'pass', 'C': 124, 'F': 16, 'P': 48, 'ps': 3572, 'seconds': 0.36657}
+2026-12-31T16:15:18Z start D
+2026-12-31T16:15:18Z trying Short
+2026-12-31T16:15:18Z off 48000
+2026-12-31T16:15:18Z idle 48000
+2026-12-31T16:15:18Z read 32 108000
+2026-12-31T16:15:19Z flip 80 204000
+2026-12-31T16:15:19Z same 80 132000 C 204
+2026-12-31T16:15:20Z shorter 188 32 80
+2026-12-31T16:15:26Z shorter 180 32 96
+2026-12-31T16:15:39Z checking 31 21.678
+2026-12-31T16:16:23Z D {'case': 'D', 'result': 'YES', 'C': 180, 'F': 32, 'P': 96, 'regions': [1, 1, 1, 1, 3], 'ready_fs': [48000, 48000, 108000, 147000, 178500], 'slack_mV': [0, 2, 9, 11, 0], 'gap_mV': 863, 'calls': 31, 'queries': 65306, 'boxes': 11832788, 'generate': 21.67764, 'check': 43.47382, 'seconds': 65.16, 'method': 'Short', 'rejected': []}
+2026-12-31T16:16:23Z simulation D {'status': 'pass', 'C': 132, 'F': 16, 'P': 40, 'ps': 3920, 'seconds': 0.39682}
+2026-12-31T16:16:23Z start C
+2026-12-31T16:16:23Z trying Short
+2026-12-31T16:16:23Z off 72000
+2026-12-31T16:16:23Z idle 72000
+2026-12-31T16:16:24Z read 56 136000
+2026-12-31T16:16:33Z flip 104 242000
+2026-12-31T16:16:34Z same 104 160000 C 244
+2026-12-31T16:16:37Z shorter 228 56 104
+2026-12-31T16:16:48Z checking 32 24.633
+2026-12-31T16:17:32Z C {'case': 'C', 'result': 'YES', 'C': 228, 'F': 56, 'P': 104, 'regions': [1, 1, 1, 1, 2], 'ready_fs': [72000, 72000, 136000, 160000, 227600], 'slack_mV': [0, 4, 1, 3, 0], 'gap_mV': 830, 'calls': 32, 'queries': 63433, 'boxes': 9672042, 'generate': 24.63331, 'check': 43.62629, 'seconds': 68.26613, 'method': 'Short', 'rejected': []}
+2026-12-31T16:17:32Z simulation C {'status': 'pass', 'C': 172, 'F': 16, 'P': 48, 'ps': 5948, 'seconds': 0.53436}
+2026-12-31T16:17:32Z start E
+2026-12-31T16:17:32Z trying Short
+2026-12-31T16:17:32Z off 72000
+2026-12-31T16:17:32Z idle 72000
+2026-12-31T16:17:33Z read 48 134000
+2026-12-31T16:17:34Z flip 96 220000
+2026-12-31T16:17:34Z same 96 156000 C 220
+2026-12-31T16:17:36Z shorter 212 48 96
+2026-12-31T16:17:44Z shorter 204 48 112
+2026-12-31T16:17:56Z shorter 196 48 80
+2026-12-31T16:18:20Z shorter 188 48 88
+2026-12-31T16:18:20Z checking 60 48.145
+2026-12-31T16:22:13Z E {'case': 'E', 'result': 'YES', 'C': 188, 'F': 48, 'P': 88, 'regions': [1, 1, 1, 1, 8], 'ready_fs': [72000, 72000, 134000, 148000, 188000], 'slack_mV': [0, 3, 5, 5, 0], 'gap_mV': 666, 'calls': 60, 'queries': 143139, 'boxes': 26447210, 'generate': 48.14453, 'check': 225.73958, 'seconds': 273.89307, 'method': 'Short', 'rejected': []}
+2026-12-31T16:22:13Z simulation E {'status': 'pass', 'C': 148, 'F': 16, 'P': 48, 'ps': 4688, 'seconds': 0.40658}
+2026-12-31T16:22:13Z start F
+2026-12-31T16:22:13Z trying Short
+2026-12-31T16:22:13Z off 156000
+2026-12-31T16:22:14Z idle 120000
+2026-12-31T16:22:18Z read 48 128000
+2026-12-31T16:22:30Z flip 120 247500
+2026-12-31T16:22:30Z same 120 178000 C 252
+2026-12-31T16:22:43Z shorter 244 48 120
+2026-12-31T16:22:57Z checking 55 43.883
+2026-12-31T16:25:30Z F {'case': 'F', 'result': 'YES', 'C': 244, 'F': 48, 'P': 120, 'regions': [2, 2, 4, 2, 8], 'ready_fs': [156000, 120000, 128000, 178000, 243600], 'slack_mV': [0, 1, 3, 2, 0], 'gap_mV': 517, 'calls': 55, 'queries': 238786, 'boxes': 47619730, 'generate': 43.88276, 'check': 153.24807, 'seconds': 197.14308, 'method': 'Short', 'rejected': []}
+2026-12-31T16:25:31Z simulation F {'status': 'pass', 'C': 172, 'F': 16, 'P': 56, 'ps': 5956, 'seconds': 0.59832}
+2026-12-31T16:25:31Z fresh G {"result": "NO", "corner": [1020, 10], "X_min": 856, "queries": 414} 0.0174
+2026-12-31T16:25:31Z fresh H {"result": "NO", "corner": [1030, 0], "X_min": 928, "queries": 408} 0.01107
+2026-12-31T16:25:41Z fresh A {"result": "YES", "C": 196, "F": 32, "P": 56, "regions": [1, 1, 1, 1, 1], "ready_fs": [36000, 36000, 104000, 102500, 194000], "slack_mV": [7, 7, 11, 2, 1], "gap_mV": 907, "queries": 36096} 9.62956
+2026-12-31T16:26:05Z fresh B {"result": "YES", "C": 172, "F": 32, "P": 88, "regions": [1, 1, 1, 2, 2], "ready_fs": [48000, 36000, 106000, 136000, 170500], "slack_mV": [9, 1, 9, 9, 2], "gap_mV": 844, "queries": 50726} 24.73987
+2026-12-31T16:26:38Z fresh C {"result": "YES", "C": 228, "F": 56, "P": 104, "regions": [1, 1, 1, 1, 2], "ready_fs": [72000, 72000, 136000, 160000, 227600], "slack_mV": [0, 4, 1, 3, 0], "gap_mV": 830, "queries": 63433} 33.05212
+2026-12-31T16:27:19Z fresh D {"result": "YES", "C": 180, "F": 32, "P": 96, "regions": [1, 1, 1, 1, 3], "ready_fs": [48000, 48000, 108000, 147000, 178500], "slack_mV": [0, 2, 9, 11, 0], "gap_mV": 863, "queries": 65306} 40.82353
+2026-12-31T16:28:44Z fresh E {"result": "YES", "C": 188, "F": 48, "P": 88, "regions": [1, 1, 1, 1, 8], "ready_fs": [72000, 72000, 134000, 148000, 188000], "slack_mV": [0, 3, 5, 5, 0], "gap_mV": 666, "queries": 143139} 84.27854
+2026-12-31T16:31:15Z fresh F {"result": "YES", "C": 244, "F": 48, "P": 120, "regions": [2, 2, 4, 2, 8], "ready_fs": [156000, 120000, 128000, 178000, 243600], "slack_mV": [0, 1, 3, 2, 0], "gap_mV": 517, "queries": 238786} 151.15348
+2026-12-31T16:31:15Z replay G {"result": "NO", "corner": [1020, 10], "X_min": 856, "queries": 414}
+2026-12-31T16:31:15Z replay H {"result": "NO", "corner": [1030, 0], "X_min": 928, "queries": 408}
+2026-12-31T16:31:15Z replay A {"result": "YES", "C": 196, "F": 32, "P": 56, "regions": [1, 1, 1, 1, 1], "ready_fs": [36000, 36000, 104000, 102500, 194000], "slack_mV": [7, 7, 11, 2, 1], "gap_mV": 907, "queries": 36096}
+2026-12-31T16:31:15Z replay B {"result": "YES", "C": 172, "F": 32, "P": 88, "regions": [1, 1, 1, 2, 2], "ready_fs": [48000, 36000, 106000, 136000, 170500], "slack_mV": [9, 1, 9, 9, 2], "gap_mV": 844, "queries": 50726}
+2026-12-31T16:31:15Z replay C {"result": "YES", "C": 228, "F": 56, "P": 104, "regions": [1, 1, 1, 1, 2], "ready_fs": [72000, 72000, 136000, 160000, 227600], "slack_mV": [0, 4, 1, 3, 0], "gap_mV": 830, "queries": 63433}
+2026-12-31T16:31:16Z replay D {"result": "YES", "C": 180, "F": 32, "P": 96, "regions": [1, 1, 1, 1, 3], "ready_fs": [48000, 48000, 108000, 147000, 178500], "slack_mV": [0, 2, 9, 11, 0], "gap_mV": 863, "queries": 65306}
+2026-12-31T16:31:16Z replay E {"result": "YES", "C": 188, "F": 48, "P": 88, "regions": [1, 1, 1, 1, 8], "ready_fs": [72000, 72000, 134000, 148000, 188000], "slack_mV": [0, 3, 5, 5, 0], "gap_mV": 666, "queries": 143139}
+2026-12-31T16:31:17Z replay F {"result": "YES", "C": 244, "F": 48, "P": 120, "regions": [2, 2, 4, 2, 8], "ready_fs": [156000, 120000, 128000, 178000, 243600], "slack_mV": [0, 1, 3, 2, 0], "gap_mV": 517, "queries": 238786}
+2026-12-31T16:31:18Z half step A {'status': 'pass', 'C': 156, 'F': 16, 'P': 40, 'ps': 5084, 'seconds': 0.69172}
+2026-12-31T16:31:18Z half step B {'status': 'pass', 'C': 124, 'F': 16, 'P': 48, 'ps': 3572, 'seconds': 0.53587}
+2026-12-31T16:31:19Z half step C {'status': 'pass', 'C': 172, 'F': 16, 'P': 48, 'ps': 5948, 'seconds': 0.83788}
+2026-12-31T16:31:20Z half step D {'status': 'pass', 'C': 132, 'F': 16, 'P': 40, 'ps': 3920, 'seconds': 0.60529}
+2026-12-31T16:31:20Z half step E {'status': 'pass', 'C': 148, 'F': 16, 'P': 48, 'ps': 4688, 'seconds': 0.69122}
+2026-12-31T16:31:21Z half step F {'status': 'pass', 'C': 172, 'F': 16, 'P': 56, 'ps': 5956, 'seconds': 0.89339}
+A {"seed": 1, "ops": 13, "steps_per_ps": 1, "gap": 0.9883173873241294, "keep": 0.21017290194295418, "restart": 0.06187410861244905}
+A {"seed": 2, "ops": 13, "steps_per_ps": 1, "gap": 1.002700438408562, "keep": 0.21979888083828958, "restart": 0.07499733632893672}
+B {"seed": 1, "ops": 13, "steps_per_ps": 1, "gap": 0.9654145931548618, "keep": 0.19649550364667395, "restart": 0.07449654663938679}
+B {"seed": 2, "ops": 13, "steps_per_ps": 1, "gap": 0.9964984584088624, "keep": 0.2144993309729088, "restart": 0.07499455217280641}
+C {"seed": 1, "ops": 13, "steps_per_ps": 1, "gap": 0.9862305044486271, "keep": 0.21020975389904767, "restart": 0.06547159097701596}
+C {"seed": 2, "ops": 13, "steps_per_ps": 1, "gap": 1.0169508629545216, "keep": 0.21202938513784253, "restart": 0.0749864830495393}
+D {"seed": 1, "ops": 13, "steps_per_ps": 1, "gap": 0.9848701841425133, "keep": 0.20466228156940972, "restart": 0.07065482354711675}
+D {"seed": 2, "ops": 13, "steps_per_ps": 1, "gap": 1.0096673972869004, "keep": 0.20764687444486513, "restart": 0.07499256780743994}
+E {"seed": 1, "ops": 13, "steps_per_ps": 1, "gap": 0.9610901285226688, "keep": 0.19589442290277687, "restart": 0.06656150125334451}
+E {"seed": 2, "ops": 13, "steps_per_ps": 1, "gap": 1.0112867778774166, "keep": 0.20857871758489233, "restart": 0.07496463785112732}
+F {"seed": 1, "ops": 13, "steps_per_ps": 1, "gap": 0.9508904599505381, "keep": 0.18046515772422794, "restart": 0.07498168528915365}
+F {"seed": 2, "ops": 13, "steps_per_ps": 1, "gap": 1.0294849315254806, "keep": 0.21545968053747286, "restart": 0.07499072391658261}
+G {"seed": 0, "ops": 1, "steps_per_ps": 1, "old_min": 0.8964602510002622, "final_X": 1.0199941835455557, "final_Y": 8.37672931020233e-07}
+H {"seed": 0, "ops": 1, "steps_per_ps": 1, "old_min": 0.9569182375707899, "final_X": 1.0299966421582545, "final_Y": 7.085869034368386e-07}
+CONTROL {'result': 'YES', 'C': 196, 'F': 32, 'P': 56, 'regions': [1, 1, 1, 1, 1], 'ready_fs': [36000, 36000, 104000, 102500, 194000], 'slack_mV': [7, 7, 11, 2, 1], 'gap_mV': 907}
+CONTROL {'result': 'NO', 'corner': [1020, 10], 'X_min': 856}
+REJECT wrong deck | different netlist
+REJECT unknown field | fields
+REJECT changed cell size | paired count
+REJECT sense rewire | DGS
+REJECT swapped targets | switch wiring
+REJECT high-impedance driver | integer range
+REJECT claimed shorter cycle | schedule
+REJECT fractional strobe | integer range
+REJECT phase shift | read exit at 36000 face 4 gap -7324000
+REJECT missing off rows | vector length
+REJECT missing recovery | last unbounded step
+REJECT omit idle | idle exit at 4000 face 1 gap -37032000
+REJECT old bit confused | guard inclusion
+REJECT old bit confused reverse | guard inclusion
+REJECT half the supply box | vector length
+REJECT impossible projection | projection range
+REJECT empty charge cut | guard inclusion
+REJECT invented exit | off exit at 0 face 0 gap -1868617000
+REJECT zero-duration prefix | last unbounded step
+REJECT increase passive line loading | idle contact at 0 face 4 gap -2576046000
+REJECT change drive after solve | same exit at 0 face 4 gap -17567967000
+REJECT omit last part of recovery | guard inclusion
+REJECT witness outside box | integer range
+REJECT false infinite duration | last unbounded step
+REJECT wrong obstruction | off exit at 0 face 3 gap -185693000
+REJECT no unselected proof | vector length
+PASS
+2026-12-31T16:31:38Z end

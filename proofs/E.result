@@ -1,0 +1,1 @@
+{"case": "E", "result": "YES", "C": 220, "F": 48, "P": 96, "regions": [1, 1, 1, 1, 2], "ready_fs": [72000, 72000, 134000, 156000, 220000], "slack_mV": [0, 3, 5, 2, 0], "gap_mV": 666, "calls": 6, "queries": 52412, "boxes": 4997044, "generate": 2.18618, "check": 18.79094, "seconds": 20.97712, "sim": {"status": "pass", "C": 148, "F": 16, "P": 48, "ps": 4688, "seconds": 0.42327}}
