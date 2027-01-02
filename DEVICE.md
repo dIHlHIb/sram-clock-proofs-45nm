@@ -4,11 +4,8 @@ Each grouped MOS represents parallel 0.50 µm by 45 nm fingers of
 the supplied write comparison law. The scalar specification is
 [finger.hpp](finger.hpp) interpreted over real arithmetic with
 the indicated branch limits. The 95 ordered model pairs are the
-binary64 inputs identified by [prepare.py](prepare.py). Use the
-decimal constants as in the upstream law. The adopted 45 nm HP
-BSIM4 comparison convention selects cvchargemod 1, omits the
-oxide ratio factor in p gate leakage and omits gate and body
-resistances. Supply and temperature are constant along a history.
+binary64 inputs identified by [prepare.py](prepare.py). Use the decimal constants as in the upstream law. Two of them are card values typed into finger.hpp: cgidl and the bottom junction grading. They equal the values in the pinned card. The adopted 45 nm HP
+BSIM4 comparison convention selects cvchargemod 1, omits the oxide ratio factor in p gate leakage and omits gate and body resistances. For the pinned card this factor equals 1, so leaving it out changes nothing. Supply and temperature are constant along a history.
 At every current tie allow the convex hull of limiting joint
 pin tuples, including the scalar cutoffs. [The exact tie rule](JOINTS.md)
 fixes the real scalar reference, which branches enter its graph and
